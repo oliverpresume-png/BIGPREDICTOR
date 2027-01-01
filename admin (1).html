@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Administration — BIG PREDICTOR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c101b;color:#f4f6fb;font-family:Arial,sans-serif}header{padding:20px 5%;border-bottom:1px solid #283447;font-size:22px;font-weight:bold}.gold{color:#f5bd45}main{width:min(700px,92%);margin:40px auto}.panel{background:#142235;border:1px solid #2a3a50;border-radius:18px;padding:24px;margin-top:25px}p{color:#aab4c4;line-height:1.5}label{display:block;margin:16px 0 8px}input{width:100%;padding:14px;border-radius:9px;border:1px solid #46566b;background:#0c1421;color:white;font-size:16px}button{width:100%;padding:14px;margin-top:18px;border:0;border-radius:9px;background:#f5bd45;color:#171717;font-weight:bold;font-size:16px}.hidden{display:none}.error{color:#ff9999;margin-top:12px}.note{font-size:13px}
+</style></head><body>
+<header>🟨 BIG <span class="gold">PREDICTOR</span></header><main>
+<p class="gold">ZONE DE GESTION</p><h1>Espace <span class="gold">administrateur</span></h1>
+<p>Accès à l'espace de gestion des analyses sportives publiques.</p>
+<section class="panel" id="setup"><h2>Créer ton mot de passe</h2><p>Choisis un mot de passe pour verrouiller cet écran sur ce navigateur.</p>
+<label for="newpass">Nouveau mot de passe</label><input id="newpass" type="password" autocomplete="new-password" placeholder="Au moins 8 caractères">
+<label for="confirm">Confirmer le mot de passe</label><input id="confirm" type="password" autocomplete="new-password" placeholder="Répéter le mot de passe">
+<button id="save">Créer le mot de passe</button><div class="error" id="setupError"></div>
+<p class="note">Attention : cette version stocke le mot de passe dans le navigateur. Ce n'est pas une protection sécurisée côté serveur et elle ne protège pas les données sensibles.</p></section>
+<section class="panel hidden" id="login"><h2>Connexion administrateur</h2><label for="pass">Mot de passe</label><input id="pass" type="password" placeholder="Entrer le mot de passe"><button id="unlock">Se connecter</button><div class="error" id="loginError"></div></section>
+<section class="panel hidden" id="admin"><h2>Gestion des contenus</h2><p>Tu es connecté sur ce navigateur. La publication réelle nécessite encore une base de données et un serveur.</p><h3>Analyses de matchs</h3><p>Connexion à une source de statistiques à ajouter.</p><h3>Matchs FIFA virtuels</h3><p>Une source de données fiable et un moteur d'analyse devront être ajoutés avant toute analyse automatique.</p><button id="lock">Se déconnecter</button></section>
+</main><script>
+const setup=document.getElementById('setup'),login=document.getElementById('login'),admin=document.getElementById('admin'),key='big_predictor_admin_password_demo';
+function show(){if(localStorage.getItem(key)){setup.classList.add('hidden');login.classList.remove('hidden')}else{setup.classList.remove('hidden');login.classList.add('hidden')}admin.classList.add('hidden')}
+document.getElementById('save').onclick=()=>{let a=document.getElementById('newpass').value,b=document.getElementById('confirm').value,e=document.getElementById('setupError');e.textContent='';if(a.length<8){e.textContent='Choisis au moins 8 caractères.';return}if(a!==b){e.textContent='Les mots de passe ne correspondent pas.';return}localStorage.setItem(key,a);show()};
+document.getElementById('unlock').onclick=()=>{let e=document.getElementById('loginError');if(document.getElementById('pass').value===localStorage.getItem(key)){e.textContent='';login.classList.add('hidden');admin.classList.remove('hidden')}else e.textContent='Mot de passe incorrect.'};
+document.getElementById('lock').onclick=()=>{document.getElementById('pass').value='';show()};show();
+</script></body></html>
