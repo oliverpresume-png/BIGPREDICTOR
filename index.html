@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="BIG PREDICTOR — analyses sportives gratuites en français, créole haïtien et anglais.">
+<title>BIG PREDICTOR | Analyses sportives gratuites</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><i>B</i> BIG <b>PREDICTOR</b></a>
+  <nav><a href="#analyses" data-i18n="navAnalysis">Analyses gratuites</a><a href="#methode" data-i18n="navMethod">Méthode</a><a href="admin.html" data-i18n="navAdmin">Administration</a></nav>
+  <label class="lang-wrap"><span class="sr-only">Language</span><select id="language" aria-label="Choose language"><option value="fr">Français</option><option value="ht">Kreyòl</option><option value="en">English</option></select></label>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow" data-i18n="eyebrow">FOOTBALL • DONNÉES • ANALYSE</div>
+  <h1 data-i18n="heroTitle">Comprendre chaque match.<br><em>Dans les détails.</em></h1>
+  <p data-i18n="heroText">Des analyses sportives gratuites, des statistiques d'équipes et des éléments de contexte pour mieux comprendre les rencontres.</p>
+  <a class="btn" href="#analyses" data-i18n="heroButton">Découvrir les analyses ↓</a><div class="ball">⚽</div>
+</section>
+<section class="stats"><div><b>100%</b><span data-i18n="free">Accès gratuit</span></div><div><b>360°</b><span data-i18n="detailed">Analyse détaillée</span></div><div><b>DATA</b><span data-i18n="facts">Faits et statistiques</span></div></section>
+<section id="analyses">
+  <div class="eyebrow" data-i18n="publicFree">PUBLIC • GRATUIT</div><h2 data-i18n="analysisTitle">Analyses des matchs</h2>
+  <p class="muted" data-i18n="analysisIntro">Les contenus réels seront publiés après vérification des statistiques.</p>
+  <article class="analysis">
+    <div class="banner"><span data-i18n="sample">EXEMPLE DE PRÉSENTATION</span><span data-i18n="football">FOOTBALL</span></div>
+    <div class="match"><div><i>A</i><b data-i18n="teamA">Équipe A</b><small data-i18n="home">À domicile</small></div><strong>VS</strong><div><i class="teal">B</i><b data-i18n="teamB">Équipe B</b><small data-i18n="away">À l'extérieur</small></div></div>
+    <div class="inside"><h3 data-i18n="detailTitle">Analyse détaillée de la rencontre</h3><p class="sample" data-i18n="sampleNote">Exemple fictif : cette fiche montre le format d'une analyse, elle ne décrit pas un match réel.</p>
+      <div class="grid">
+        <div><small>01</small><h4 data-i18n="form">Forme récente</h4><p data-i18n="formText">Résumé des derniers résultats et de la période étudiée.</p></div>
+        <div><small>02</small><h4 data-i18n="attack">Statistiques offensives</h4><p data-i18n="attackText">Buts marqués, occasions créées et régularité offensive.</p></div>
+        <div><small>03</small><h4 data-i18n="defense">Statistiques défensives</h4><p data-i18n="defenseText">Buts encaissés et tendances défensives observées.</p></div>
+        <div><small>04</small><h4 data-i18n="venue">Domicile / extérieur</h4><p data-i18n="venueText">Comparaison des performances selon le lieu du match.</p></div>
+        <div><small>05</small><h4 data-i18n="h2h">Confrontations directes</h4><p data-i18n="h2hText">Historique des rencontres précédentes disponibles.</p></div>
+        <div><small>06</small><h4 data-i18n="context">Contexte du match</h4><p data-i18n="contextText">Calendrier, repos et absences confirmées par des sources fiables.</p></div>
+      </div>
+      <div class="summary"><b data-i18n="summary">Résumé factuel</b><p data-i18n="summaryText">Points importants, tendances observées et incertitudes. Aucune issue de match n'est garantie.</p></div>
+    </div>
+  </article>
+  <div class="note" data-i18n="note">✦ Les analyses réelles apparaîtront ici après vérification et publication.</div>
+</section>
+<section id="methode"><div class="eyebrow" data-i18n="methodEyebrow">NOTRE MÉTHODE</div><h2 data-i18n="methodTitle">Une analyse claire, pas des promesses.</h2>
+  <div class="steps"><p><b>01</b><span data-i18n="step1">Collecte des données sportives disponibles</span></p><p><b>02</b><span data-i18n="step2">Comparaison des statistiques des équipes</span></p><p><b>03</b><span data-i18n="step3">Vérification des informations et du contexte</span></p><p><b>04</b><span data-i18n="step4">Publication gratuite d'un résumé détaillé</span></p></div>
+</section>
+<aside><b data-i18n="important">À savoir</b><p data-i18n="disclaimer">BIG PREDICTOR est un prototype d'information sportive. Les statistiques historiques ne garantissent pas les résultats futurs. Le site ne propose pas de cotes, coupons ou recommandations de pari. Les données en direct et l'automatisation ne sont pas encore connectées.</p></aside>
+<footer><a class="brand" href="index.html"><i>B</i> BIG <b>PREDICTOR</b></a><span>© 2027 BIG PREDICTOR</span><a href="https://whatsapp.com/channel/0029Vb6pNDGBKfi5raPdzG2c" target="_blank" rel="noopener" data-i18n="whatsapp">Canal WhatsApp ↗</a></footer>
+</main>
+<script>
+const translations = {
+fr:{
+navAnalysis:"Analyses gratuites",navMethod:"Méthode",navAdmin:"Administration",eyebrow:"FOOTBALL • DONNÉES • ANALYSE",heroTitle:"Comprendre chaque match.<br><em>Dans les détails.</em>",heroText:"Des analyses sportives gratuites, des statistiques d'équipes et des éléments de contexte pour mieux comprendre les rencontres.",heroButton:"Découvrir les analyses ↓",free:"Accès gratuit",detailed:"Analyse détaillée",facts:"Faits et statistiques",publicFree:"PUBLIC • GRATUIT",analysisTitle:"Analyses des matchs",analysisIntro:"Les contenus réels seront publiés après vérification des statistiques.",sample:"EXEMPLE DE PRÉSENTATION",football:"FOOTBALL",teamA:"Équipe A",teamB:"Équipe B",home:"À domicile",away:"À l'extérieur",detailTitle:"Analyse détaillée de la rencontre",sampleNote:"Exemple fictif : cette fiche montre le format d'une analyse, elle ne décrit pas un match réel.",form:"Forme récente",formText:"Résumé des derniers résultats et de la période étudiée.",attack:"Statistiques offensives",attackText:"Buts marqués, occasions créées et régularité offensive.",defense:"Statistiques défensives",defenseText:"Buts encaissés et tendances défensives observées.",venue:"Domicile / extérieur",venueText:"Comparaison des performances selon le lieu du match.",h2h:"Confrontations directes",h2hText:"Historique des rencontres précédentes disponibles.",context:"Contexte du match",contextText:"Calendrier, repos et absences confirmées par des sources fiables.",summary:"Résumé factuel",summaryText:"Points importants, tendances observées et incertitudes. Aucune issue de match n'est garantie.",note:"✦ Les analyses réelles apparaîtront ici après vérification et publication.",methodEyebrow:"NOTRE MÉTHODE",methodTitle:"Une analyse claire, pas des promesses.",step1:"Collecte des données sportives disponibles",step2:"Comparaison des statistiques des équipes",step3:"Vérification des informations et du contexte",step4:"Publication gratuite d'un résumé détaillé",important:"À savoir",disclaimer:"BIG PREDICTOR est un prototype d'information sportive. Les statistiques historiques ne garantissent pas les résultats futurs. Le site ne propose pas de cotes, coupons ou recommandations de pari. Les données en direct et l'automatisation ne sont pas encore connectées.",whatsapp:"Canal WhatsApp ↗"},
+ht:{
+navAnalysis:"Analiz gratis",navMethod:"Metòd nou",navAdmin:"Administrasyon",eyebrow:"FOUTBÒL • DONE • ANALIZ",heroTitle:"Konprann chak match.<br><em>Nan tout detay.</em>",heroText:"Analiz espòtif gratis, estatistik ekip yo ak enfòmasyon sou match yo pou ede w konprann sa k ap pase sou teren an.",heroButton:"Gade analiz yo ↓",free:"Aksè gratis",detailed:"Analiz an detay",facts:"Enfòmasyon ak estatistik",publicFree:"POU TOUT MOUN • GRATIS",analysisTitle:"Analiz match yo",analysisIntro:"N ap pibliye analiz reyèl yo apre nou fin verifye estatistik yo.",sample:"EGZANP PREZANTASYON",football:"FOUTBÒL",teamA:"Ekip A",teamB:"Ekip B",home:"Lakayan",away:"Deplasman",detailTitle:"Analiz detaye match la",sampleNote:"Egzanp envante: fich sa a montre kijan yon analiz ap parèt. Li pa dekri yon match reyèl.",form:"Dènye pèfòmans",formText:"Rezime dènye rezilta ekip yo ak peryòd n ap etidye a.",attack:"Estatistik atak",attackText:"Gòl ekip la make, okazyon li kreye ak regilarite nan atak.",defense:"Estatistik defans",defenseText:"Gòl ekip la pran ak tandans nou remake nan defans lan.",venue:"Lakayan / deplasman",venueText:"Konpare pèfòmans ekip yo selon kote match la fèt.",h2h:"Match yo te jwe youn kont lòt",h2hText:"Istwa ansyen rankont ekip yo lè enfòmasyon disponib.",context:"Kontèks match la",contextText:"Kalandriye, tan repo ak absans ki konfime nan sous serye.",summary:"Rezime enfòmasyon yo",summaryText:"Pwen enpòtan, tandans nou remake ak sa nou poko konnen. Pa gen okenn rezilta ki garanti.",note:"✦ Analiz reyèl yo ap parèt la apre verifikasyon ak piblikasyon.",methodEyebrow:"METÒD NOU",methodTitle:"Analiz klè, san pwomès ki pa reyèl.",step1:"Rasanble enfòmasyon espòtif ki disponib",step2:"Konpare estatistik ekip yo",step3:"Verifye enfòmasyon ak kontèks match la",step4:"Pibliye yon rezime detaye gratis",important:"Enfòmasyon enpòtan",disclaimer:"BIG PREDICTOR se yon pwototip enfòmasyon espòtif. Estatistik pase yo pa garanti rezilta demen. Sit la pa bay kòt, tikè paryaj ni konsèy pou parye. Done an dirèk ak fonksyon otomatik yo poko konekte.",whatsapp:"Chanèl WhatsApp ↗"},
+en:{
+navAnalysis:"Free analyses",navMethod:"Our method",navAdmin:"Administration",eyebrow:"FOOTBALL • DATA • ANALYSIS",heroTitle:"Understand every match.<br><em>In detail.</em>",heroText:"Free sports analysis, team statistics and match context to help you understand the game.",heroButton:"Explore analyses ↓",free:"Free access",detailed:"Detailed analysis",facts:"Facts and statistics",publicFree:"PUBLIC • FREE",analysisTitle:"Match analysis",analysisIntro:"Real analyses will be published after the statistics have been checked.",sample:"LAYOUT EXAMPLE",football:"FOOTBALL",teamA:"Team A",teamB:"Team B",home:"Home team",away:"Away team",detailTitle:"Detailed match analysis",sampleNote:"Fictional example: this card shows the analysis format. It does not describe a real match.",form:"Recent form",formText:"A summary of recent results and the period being reviewed.",attack:"Attacking statistics",attackText:"Goals scored, chances created and attacking consistency.",defense:"Defensive statistics",defenseText:"Goals conceded and observed defensive trends.",venue:"Home / away",venueText:"A comparison of performances based on the match location.",h2h:"Head-to-head record",h2hText:"Available history of previous meetings between the teams.",context:"Match context",contextText:"Schedule, rest and absences confirmed by reliable sources.",summary:"Factual summary",summaryText:"Key points, observed trends and uncertainties. No match outcome is guaranteed.",note:"✦ Real analyses will appear here after review and publication.",methodEyebrow:"OUR METHOD",methodTitle:"Clear analysis, not empty promises.",step1:"Collect available sports data",step2:"Compare team statistics",step3:"Verify information and match context",step4:"Publish a detailed summary for free",important:"Please note",disclaimer:"BIG PREDICTOR is a sports information prototype. Historical statistics do not guarantee future results. The site does not provide odds, betting slips or betting recommendations. Live data and automation are not connected yet.",whatsapp:"WhatsApp channel ↗"}
+};
+function setLanguage(lang){
+ const dict=translations[lang]||translations.fr;
+ document.documentElement.lang=lang==="ht"?"ht":lang;
+ document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(dict[key]!==undefined)el.innerHTML=dict[key];});
+ try{localStorage.setItem("bigPredictorLanguage",lang)}catch(e){}
+}
+const picker=document.getElementById("language");
+let initial="fr";try{initial=localStorage.getItem("bigPredictorLanguage")||"fr"}catch(e){}
+picker.value=initial;setLanguage(initial);picker.addEventListener("change",e=>setLanguage(e.target.value));
+</script>
+</body></html>
